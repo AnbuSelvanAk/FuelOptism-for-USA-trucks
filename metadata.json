@@ -1,0 +1,5 @@
+{
+  "name": "FuelOptim - Route Planner",
+  "description": "An optimized fuel route planner for truck drivers. Calculates optimal stops based on fuel prices, vehicle range (500mi), and route efficiency using OSRM and Leaflet.",
+  "requestFramePermissions": []
+}
